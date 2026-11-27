@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">CubeSolve</string>
+    <string name="tab_cubic">ทรงลูกบาศก์</string>
+    <string name="tab_other">ปริศนาอื่น ๆ</string>
+    <string name="tab_patterns">ลวดลาย</string>
+</resources>
